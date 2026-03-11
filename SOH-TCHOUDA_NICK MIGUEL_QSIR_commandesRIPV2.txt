@@ -1,0 +1,13 @@
+
+Pour la configuration des interfaces de  routeurs et du protocole RIPV2 j'ai utiliser les commands suivantes :
+- enable :permet d'acceder au  mode privileger 
+- configure terminal : acces au mode configuration globale
+- interface {nom_interface} : permet l'acces a une interface precises du routeur 
+- ip addresse {ip} : addresser une interface
+- no shutdown : active une interface
+- exit : retrograde d'un niveau de privilege elever a un niveau moin elever
+- router rip : active le protocole rip
+- version 2 : permet d'utiliser RIPV2 a la pace de RIPV1
+- network {addresse reseau} : permet d'indiquer les reseaux utilisant RIP directement connectes au routeur
+- no auto-summary : desactive l'auto-agregation
+- Debug ip rip : afficher les routes apprise par RIP
